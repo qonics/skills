@@ -105,6 +105,7 @@ skills/
     SKILL.md              one folder for each product
 .claude-plugin/
   marketplace.json        lists the skills for the Claude Code plugin install
+LICENSE
 README.md
 ```
 
@@ -149,3 +150,9 @@ Do not paste API keys, phone numbers or message content into an issue.
 
 For questions about a product itself, use its own documentation: SwiftQom is at
 [swiftqom.io/docs](https://swiftqom.io/docs).
+
+## License
+
+[MIT](LICENSE). You are free to use, copy and adapt these skills, including in commercial projects.
+The license covers the skill files in this repository, not the Qonics products or their APIs, which
+have their own terms.
