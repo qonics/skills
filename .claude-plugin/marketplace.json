@@ -1,0 +1,21 @@
+{
+  "name": "qonics",
+  "owner": {
+    "name": "Qonics Inc"
+  },
+  "metadata": {
+    "description": "Agent skills for Qonics products",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "swiftqom",
+      "description": "Integrate SwiftQom SMS: send single and bulk SMS, check delivery status, read the credit balance and verify delivery callbacks",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/swiftqom"
+      ]
+    }
+  ]
+}
